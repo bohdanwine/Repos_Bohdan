@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F235A9C3-D076-4E07-BAD6-1831D6A7ED2C}|..\\2.4\\2.4.vcxproj|E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.4\\2.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49180A5C-D26D-4287-AE83-9841A327CCCA}|..\\2.6\\2.6.vcxproj|E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.6\\2.6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E513DC4-3F18-4DF3-A63A-452E728ACD64}|..\\2.5\\2.5.vcxproj|E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.5\\2.5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E22AEAA2-A4D4-4938-91F1-D495D7D002A9}|..\\2.3\\2.3.vcxproj|E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.3\\2.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E820F22-D931-442E-92AE-3288D55B229A}|..\\2.2\\2.2.vcxproj|E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.2\\2.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510CAC98-C737-4477-BF71-1C9C4F9B93F6}|2.1.vcxproj|E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.1\\2.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{510CAC98-C737-4477-BF71-1C9C4F9B93F6}|2.1.vcxproj|solutionrelative:2.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "2.6.cpp",
+              "DocumentMoniker": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.6\\2.6.cpp",
+              "RelativeDocumentMoniker": "..\\2.6\\2.6.cpp",
+              "ToolTip": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.6\\2.6.cpp",
+              "RelativeToolTip": "..\\2.6\\2.6.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T14:22:31.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "2.5.cpp",
+              "DocumentMoniker": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.5\\2.5.cpp",
+              "RelativeDocumentMoniker": "..\\2.5\\2.5.cpp",
+              "ToolTip": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.5\\2.5.cpp",
+              "RelativeToolTip": "..\\2.5\\2.5.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T14:20:36.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "2.4.cpp",
+              "DocumentMoniker": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.4\\2.4.cpp",
+              "RelativeDocumentMoniker": "..\\2.4\\2.4.cpp",
+              "ToolTip": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.4\\2.4.cpp",
+              "RelativeToolTip": "..\\2.4\\2.4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T14:18:56.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "2.3.cpp",
+              "DocumentMoniker": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.3\\2.3.cpp",
+              "RelativeDocumentMoniker": "..\\2.3\\2.3.cpp",
+              "ToolTip": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.3\\2.3.cpp",
+              "RelativeToolTip": "..\\2.3\\2.3.cpp",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T14:17:12.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "2.2.cpp",
+              "DocumentMoniker": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.2\\2.2.cpp",
+              "RelativeDocumentMoniker": "..\\2.2\\2.2.cpp",
+              "ToolTip": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.2\\2.2.cpp",
+              "RelativeToolTip": "..\\2.2\\2.2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T14:14:42.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "2.1.cpp",
+              "DocumentMoniker": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.1\\2.1.cpp",
+              "RelativeDocumentMoniker": "2.1.cpp",
+              "ToolTip": "E:\\University(Programming projects)\\FoP\\Laba 2 FoP\\2.1\\2.1.cpp",
+              "RelativeToolTip": "2.1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T14:13:12.344Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
